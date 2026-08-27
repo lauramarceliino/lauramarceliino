@@ -83,9 +83,9 @@ Atuo nas áreas de **Desenvolvimento de Software (Web e ERP/ADVPL)**, **Análise
 
 ## 🎓 Formação Acadêmica & Cursos
 
-- **Bacharelado em Engenharia de Computação** — Universidade Federal do Rio Grande do Norte (*Em andamento*)[cite: 1]
-- **Bacharelado em Ciências e Tecnologia** — Universidade Federal do Rio Grande do Norte (*Concluído em 12/2023*)[cite: 1]
-- **Cursos:** Microsoft Excel Avançado, Introdução à Análise de Dados (Power BI), Fundamentos de TI (Fundação Bradesco)[cite: 1].
+- **Bacharelado em Engenharia de Computação** — Universidade Federal do Rio Grande do Norte (*Em andamento*)
+- **Bacharelado em Ciências e Tecnologia** — Universidade Federal do Rio Grande do Norte (*Concluído em 12/2023*)
+- **Cursos:** Microsoft Excel Avançado, Introdução à Análise de Dados (Power BI), Fundamentos de TI (Fundação Bradesco)
 
 ---
 
