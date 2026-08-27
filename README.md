@@ -6,7 +6,7 @@
 
 🎓 **Engenheira de Computação** (em andamento) e **Bacharel em Ciências e Tecnologia** pela **UFRN**.
 
-Atuo nas áreas de **Desenvolvimento de Software (Web e ERP/ADVPL)**, **Análise e Ciência de Dados**, **Inteligência Artificial** e **Sistemas Embarcados / IoT**. Possuo experiência prática em todo o ciclo de vida de desenvolvimento de software, gestão de backlog/sprints e otimização de sistemas.
+Atuo nas áreas de **Desenvolvimento de Software**, **Análise e Ciência de Dados**, **Inteligência Artificial** e **Sistemas Embarcados / IoT**. Possuo experiência prática em todo o ciclo de vida de desenvolvimento de software, gestão de backlog/sprints e otimização de sistemas.
 
 ---
 
