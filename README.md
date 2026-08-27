@@ -22,6 +22,8 @@ Atuo nas áreas de **Desenvolvimento de Software (Web e ERP/ADVPL)**, **Análise
 ![VHDL](https://img.shields.io/badge/VHDL-Hardware-darkgreen?style=flat-square)
 
 ### **Bancos de Dados & Backend / Nuvem**
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC292B?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
