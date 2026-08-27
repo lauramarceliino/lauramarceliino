@@ -88,5 +88,5 @@ Atuo nas áreas de **Desenvolvimento de Software (Web e ERP/ADVPL)**, **Análise
 ---
 
 🌐 **Como me encontrar:**
-- 📧 Email: [lauraesuf@gmail.com](mailto:lauraesuf@gmail.com)[cite: 1]
-- 📍 Natal, RN - Brasil[cite: 1]
+- 📧 Email: [lauraesuf@gmail.com](mailto:lauraesuf@gmail.com)
+- 📍 Natal, RN - Brasil
